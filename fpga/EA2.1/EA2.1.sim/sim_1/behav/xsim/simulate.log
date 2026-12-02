@@ -1,0 +1,7 @@
+Time resolution is 1 ps
+Error: Erreur : 1 et 0 
+Time: 20 ns  Iteration: 0  Process: /tb_Top_level/stim  File: C:/Users/kaoue67/maitrise_elec_laval/fpga/EA2.1/EA2.1.srcs/sim_1/new/tb_Top_level.vhd
+Error: Erreur : 0 et 1 
+Time: 30 ns  Iteration: 0  Process: /tb_Top_level/stim  File: C:/Users/kaoue67/maitrise_elec_laval/fpga/EA2.1/EA2.1.srcs/sim_1/new/tb_Top_level.vhd
+Note: Fin de simulation
+Time: 40 ns  Iteration: 0  Process: /tb_Top_level/stim  File: C:/Users/kaoue67/maitrise_elec_laval/fpga/EA2.1/EA2.1.srcs/sim_1/new/tb_Top_level.vhd
